@@ -1,0 +1,21 @@
+{
+  "name": "llm-cache",
+  "version": "1.0.0",
+  "description": "Cache LLM responses. Eliminate 60%+ duplicate API calls. Zero deps.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "llm-cache": "./bin/llm-cache.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": ["llm", "cache", "ai", "cost-optimization", "openai", "deduplication"],
+  "author": "hijrahassalam",
+  "license": "MIT",
+  "files": ["index.js", "bin/", "examples/"]
+}
